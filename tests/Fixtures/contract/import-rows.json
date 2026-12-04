@@ -1,0 +1,220 @@
+{
+    "vectors": [
+        {
+            "row": {
+                "key": "theme",
+                "value": "dark"
+            },
+            "payload": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": null,
+                "owner_id": null
+            }
+        },
+        {
+            "row": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": "user",
+                "owner_id": 5
+            },
+            "payload": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": "user",
+                "owner_id": 5
+            }
+        },
+        {
+            "row": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": "user",
+                "owner_id": "5"
+            },
+            "payload": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": "user",
+                "owner_id": 5
+            }
+        },
+        {
+            "row": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": "user",
+                "owner_id": "01J0000000000000000000000Z"
+            },
+            "payload": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": "user",
+                "owner_id": "01J0000000000000000000000Z"
+            }
+        },
+        {
+            "row": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": "user"
+            },
+            "payload": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": null,
+                "owner_id": null
+            }
+        },
+        {
+            "row": {
+                "key": "theme",
+                "value": "dark",
+                "owner_id": 5
+            },
+            "payload": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": null,
+                "owner_id": null
+            }
+        },
+        {
+            "row": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": "",
+                "owner_id": ""
+            },
+            "payload": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": null,
+                "owner_id": null
+            }
+        },
+        {
+            "row": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": "user",
+                "owner_id": -5
+            },
+            "payload": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": "user",
+                "owner_id": -5
+            }
+        },
+        {
+            "row": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": "user",
+                "owner_id": 5.5
+            },
+            "payload": {
+                "key": "theme",
+                "value": "dark",
+                "owner_type": null,
+                "owner_id": null
+            }
+        },
+        {
+            "row": {
+                "key": "flag",
+                "value": true
+            },
+            "payload": {
+                "key": "flag",
+                "value": "1",
+                "owner_type": null,
+                "owner_id": null
+            }
+        },
+        {
+            "row": {
+                "key": "flag",
+                "value": false
+            },
+            "payload": {
+                "key": "flag",
+                "value": "0",
+                "owner_type": null,
+                "owner_id": null
+            }
+        },
+        {
+            "row": {
+                "key": "count",
+                "value": 12
+            },
+            "payload": {
+                "key": "count",
+                "value": "12",
+                "owner_type": null,
+                "owner_id": null
+            }
+        },
+        {
+            "row": {
+                "key": "ratio",
+                "value": 0.25
+            },
+            "payload": {
+                "key": "ratio",
+                "value": "0.25",
+                "owner_type": null,
+                "owner_id": null
+            }
+        },
+        {
+            "row": {
+                "key": "nothing",
+                "value": null
+            },
+            "payload": {
+                "key": "nothing",
+                "value": null,
+                "owner_type": null,
+                "owner_id": null
+            }
+        },
+        {
+            "row": {
+                "key": "nothing"
+            },
+            "payload": {
+                "key": "nothing",
+                "value": null,
+                "owner_type": null,
+                "owner_id": null
+            }
+        },
+        {
+            "row": {
+                "key": "list",
+                "value": [
+                    1,
+                    2
+                ]
+            },
+            "error": "The value of option row [list] must be a string, number, boolean or null, array given."
+        },
+        {
+            "row": {
+                "value": "x"
+            },
+            "error": "Each option row requires a string \"key\"."
+        },
+        {
+            "row": {
+                "key": 5,
+                "value": "x"
+            },
+            "error": "Each option row requires a string \"key\"."
+        }
+    ]
+}

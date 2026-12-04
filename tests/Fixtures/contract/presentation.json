@@ -1,0 +1,59 @@
+{
+    "vectors": [
+        {
+            "key": "theme",
+            "readable": "Theme",
+            "group_label": "Theme"
+        },
+        {
+            "key": "ThemeOption",
+            "readable": "Theme Option",
+            "group_label": "Themeoption"
+        },
+        {
+            "key": "mail.from",
+            "readable": "Mail.from",
+            "group_label": "Mail.from"
+        },
+        {
+            "key": "dark_mode",
+            "readable": "Dark_Mode",
+            "group_label": "Dark_Mode"
+        },
+        {
+            "key": "darkMode",
+            "readable": "Dark Mode",
+            "group_label": "Darkmode"
+        },
+        {
+            "key": "already spaced",
+            "readable": "Already Spaced",
+            "group_label": "Already Spaced"
+        },
+        {
+            "key": "HTMLParser",
+            "readable": "H T M L Parser",
+            "group_label": "Htmlparser"
+        },
+        {
+            "key": "2fa",
+            "readable": "2Fa",
+            "group_label": "2Fa"
+        },
+        {
+            "key": "x",
+            "readable": "X",
+            "group_label": "X"
+        },
+        {
+            "key": "billing-address",
+            "readable": "Billing Address",
+            "group_label": "Billing Address"
+        },
+        {
+            "key": "žltý kôň",
+            "readable": "Žltý Kôň",
+            "group_label": "Žltý Kôň"
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+{
+    "app_key": "base64:BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwc=",
+    "cipher": "AES-256-CBC",
+    "vectors": [
+        {
+            "cast": "string",
+            "value": "top secret",
+            "raw": "eyJpdiI6IjF6TGdPcGYrUUJ3Vk5BRkFSRll3Unc9PSIsInZhbHVlIjoiY3V6SElBQW5yVXBxa1l0MEdGWXRWdz09IiwibWFjIjoiMzI2NzcxMjVkNTE5NTI5MWUwOTZiZjZmNTlmOTIzMWI4MmRjM2I0NDZhYmRhZGQwYjkwNzE5YWVkMjAyYjE2ZiIsInRhZyI6IiJ9"
+        },
+        {
+            "cast": "integer",
+            "value": 42,
+            "raw": "eyJpdiI6IkZaZVZVQjE0QU50UTIwNHlIL09uY1E9PSIsInZhbHVlIjoiTy82UEdTdXRFaldWQlRUWDBjREh2dz09IiwibWFjIjoiYzI2MjZlMzA1OWUwNzkzMjdmNzlhN2ZhNTBlNDJjNWIzNjk4OTA5MzMyYzZjYmYyMzcwYzY4N2Y5MzhhNTMwMyIsInRhZyI6IiJ9"
+        },
+        {
+            "cast": "boolean",
+            "value": true,
+            "raw": "eyJpdiI6IkpiTzV5eVlrL0IrTmFVdWdqLzBHWkE9PSIsInZhbHVlIjoiNUZMQ3ZuNEw0eXN3cTJaaVhBdWRZQT09IiwibWFjIjoiNDE3YTM0MGY4NzdhYTRhYTFhMTRjYjMwNDkwMTBkMzg5YzVlNDcyNDQ1OWQwNzEyMmU3OGJhYmNkMzhlYjBhMyIsInRhZyI6IiJ9"
+        },
+        {
+            "cast": "array",
+            "value": {
+                "token": "abc",
+                "n": 1
+            },
+            "raw": "eyJpdiI6InlpWldOYTB3OThzNEltaWlmVkJvYlE9PSIsInZhbHVlIjoiWEJTR0taWVJjbW5TbXNwT0ZKWVlTOUF1eWxaZ3B1L3dlaTdPaGsxdzhOdz0iLCJtYWMiOiI4OTA0ZDcyMTBlZGI0YTBkZWQ3YzY0N2E1NzExNjQ4NDgxM2UzNDlhOTAwZTE5MDdmODkwYzVhYjI3ODc0OGE2IiwidGFnIjoiIn0="
+        },
+        {
+            "cast": "string",
+            "value": "Žilina",
+            "raw": "eyJpdiI6IlNCalBpcGVhNFVCOVl5WXdaNmJvVEE9PSIsInZhbHVlIjoidFUxREI3WkRMK1ViMWdiemErQ3N3QT09IiwibWFjIjoiMDQ0MjZlNDQyYmM3NzA3ODczZTFiZDllNzFhYTNkMGY1NDk1NDZiZDJlMWVhM2NiNmFmMzUxZDIwOTBiNTg4ZCIsInRhZyI6IiJ9"
+        }
+    ]
+}

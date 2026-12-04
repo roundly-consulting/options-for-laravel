@@ -1,0 +1,382 @@
+{
+    "enums": {
+        "enum:string": [
+            "active",
+            "inactive"
+        ],
+        "enum:int": [
+            1,
+            2
+        ]
+    },
+    "writes": [
+        {
+            "cast": "string",
+            "value": "hello",
+            "raw": "hello",
+            "read": "hello"
+        },
+        {
+            "cast": "string",
+            "value": "",
+            "raw": "",
+            "read": ""
+        },
+        {
+            "cast": "string",
+            "value": "Žilina / ünïcode \"quoted\"",
+            "raw": "Žilina / ünïcode \"quoted\"",
+            "read": "Žilina / ünïcode \"quoted\""
+        },
+        {
+            "cast": "integer",
+            "value": 0,
+            "raw": "0",
+            "read": 0
+        },
+        {
+            "cast": "integer",
+            "value": 42,
+            "raw": "42",
+            "read": 42
+        },
+        {
+            "cast": "integer",
+            "value": -7,
+            "raw": "-7",
+            "read": -7
+        },
+        {
+            "cast": "float",
+            "value": 1.5,
+            "raw": "1.5",
+            "read": 1.5
+        },
+        {
+            "cast": "float",
+            "value": 1.0,
+            "raw": "1",
+            "read": 1.0
+        },
+        {
+            "cast": "float",
+            "value": -2.25,
+            "raw": "-2.25",
+            "read": -2.25
+        },
+        {
+            "cast": "float",
+            "value": 0.30000000000000004,
+            "raw": "0.3",
+            "read": 0.3
+        },
+        {
+            "cast": "float",
+            "value": 1.0e+20,
+            "raw": "1.0E+20",
+            "read": 1.0e+20
+        },
+        {
+            "cast": "float",
+            "value": 1.0e-7,
+            "raw": "1.0E-7",
+            "read": 1.0e-7
+        },
+        {
+            "cast": "float",
+            "value": 123456789.125,
+            "raw": "123456789.125",
+            "read": 123456789.125
+        },
+        {
+            "cast": "boolean",
+            "value": true,
+            "raw": "1",
+            "read": true
+        },
+        {
+            "cast": "boolean",
+            "value": false,
+            "raw": "0",
+            "read": false
+        },
+        {
+            "cast": "array",
+            "value": {
+                "a": 1,
+                "b": [
+                    true,
+                    null
+                ]
+            },
+            "raw": "{\"a\":1,\"b\":[true,null]}",
+            "read": {
+                "a": 1,
+                "b": [
+                    true,
+                    null
+                ]
+            }
+        },
+        {
+            "cast": "array",
+            "value": [
+                1,
+                2,
+                3
+            ],
+            "raw": "[1,2,3]",
+            "read": [
+                1,
+                2,
+                3
+            ]
+        },
+        {
+            "cast": "array",
+            "value": [],
+            "raw": "[]",
+            "read": []
+        },
+        {
+            "cast": "array",
+            "value": {
+                "url": "https://example.com/a/b",
+                "name": "Žilina",
+                "emoji": "😀",
+                "float": 1.0,
+                "half": 0.5
+            },
+            "raw": "{\"url\":\"https:\\/\\/example.com\\/a\\/b\",\"name\":\"\\u017dilina\",\"emoji\":\"\\ud83d\\ude00\",\"float\":1,\"half\":0.5}",
+            "read": {
+                "url": "https://example.com/a/b",
+                "name": "Žilina",
+                "emoji": "😀",
+                "float": 1,
+                "half": 0.5
+            }
+        },
+        {
+            "cast": "json",
+            "value": {
+                "nested": {
+                    "list": [
+                        "x",
+                        "y"
+                    ],
+                    "empty": {}
+                }
+            },
+            "raw": "{\"nested\":{\"list\":[\"x\",\"y\"],\"empty\":{}}}",
+            "read": {
+                "nested": {
+                    "list": [
+                        "x",
+                        "y"
+                    ],
+                    "empty": []
+                }
+            }
+        },
+        {
+            "cast": "collection",
+            "value": {
+                "collection": [
+                    "dark",
+                    "light"
+                ]
+            },
+            "raw": "[\"dark\",\"light\"]",
+            "read": {
+                "collection": [
+                    "dark",
+                    "light"
+                ]
+            }
+        },
+        {
+            "cast": "date",
+            "value": {
+                "datetime": "2026-03-04 15:16:17"
+            },
+            "raw": "2026-03-04 15:16:17",
+            "read": {
+                "datetime": "2026-03-04 00:00:00"
+            }
+        },
+        {
+            "cast": "date",
+            "value": "2026-03-04",
+            "raw": "2026-03-04 00:00:00",
+            "read": {
+                "datetime": "2026-03-04 00:00:00"
+            }
+        },
+        {
+            "cast": "datetime",
+            "value": {
+                "datetime": "2026-03-04 05:06:07"
+            },
+            "raw": "2026-03-04 05:06:07",
+            "read": {
+                "datetime": "2026-03-04 05:06:07"
+            }
+        },
+        {
+            "cast": "datetime",
+            "value": {
+                "datetime": "2026-12-31 23:59:59"
+            },
+            "raw": "2026-12-31 23:59:59",
+            "read": {
+                "datetime": "2026-12-31 23:59:59"
+            }
+        },
+        {
+            "cast": "immutable_datetime",
+            "value": {
+                "datetime": "2027-01-02 03:04:05"
+            },
+            "raw": "2027-01-02 03:04:05",
+            "read": {
+                "datetime": "2027-01-02 03:04:05"
+            }
+        },
+        {
+            "cast": "enum:string",
+            "value": {
+                "enum": "active"
+            },
+            "raw": "active",
+            "read": {
+                "enum": "active"
+            }
+        },
+        {
+            "cast": "enum:int",
+            "value": {
+                "enum": 2
+            },
+            "raw": "2",
+            "read": {
+                "enum": 2
+            }
+        }
+    ],
+    "reads": [
+        {
+            "cast": "integer",
+            "raw": "12abc",
+            "read": 12
+        },
+        {
+            "cast": "integer",
+            "raw": "abc",
+            "read": 0
+        },
+        {
+            "cast": "integer",
+            "raw": "-3",
+            "read": -3
+        },
+        {
+            "cast": "integer",
+            "raw": "4.7",
+            "read": 4
+        },
+        {
+            "cast": "float",
+            "raw": "1e3",
+            "read": 1000.0
+        },
+        {
+            "cast": "float",
+            "raw": "abc",
+            "read": 0.0
+        },
+        {
+            "cast": "float",
+            "raw": "2.50",
+            "read": 2.5
+        },
+        {
+            "cast": "boolean",
+            "raw": "0",
+            "read": false
+        },
+        {
+            "cast": "boolean",
+            "raw": "",
+            "read": false
+        },
+        {
+            "cast": "boolean",
+            "raw": "1",
+            "read": true
+        },
+        {
+            "cast": "boolean",
+            "raw": "false",
+            "read": true
+        },
+        {
+            "cast": "boolean",
+            "raw": "yes",
+            "read": true
+        },
+        {
+            "cast": "array",
+            "raw": "not json",
+            "read": null
+        },
+        {
+            "cast": "array",
+            "raw": "null",
+            "read": null
+        },
+        {
+            "cast": "array",
+            "raw": "{\"a\":\"\\/x\",\"b\":\"\\u017d\"}",
+            "read": {
+                "a": "/x",
+                "b": "Ž"
+            }
+        },
+        {
+            "cast": "date",
+            "raw": "2026-03-04 15:16:17",
+            "read": {
+                "datetime": "2026-03-04 00:00:00"
+            }
+        },
+        {
+            "cast": "datetime",
+            "raw": "2026-03-04 15:16:17",
+            "read": {
+                "datetime": "2026-03-04 15:16:17"
+            }
+        },
+        {
+            "cast": "enum:string",
+            "raw": "unknown",
+            "read": null
+        },
+        {
+            "cast": "enum:int",
+            "raw": "2",
+            "read": {
+                "enum": 2
+            }
+        },
+        {
+            "cast": "enum:int",
+            "raw": "x",
+            "read": null
+        },
+        {
+            "cast": "string",
+            "raw": null,
+            "read": null
+        }
+    ]
+}

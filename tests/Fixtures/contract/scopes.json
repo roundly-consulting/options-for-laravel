@@ -1,0 +1,58 @@
+{
+    "vectors": [
+        {
+            "owner_type": null,
+            "owner_id": null,
+            "scope": "global",
+            "fingerprint": "options:theme:global"
+        },
+        {
+            "owner_type": "user",
+            "owner_id": 1,
+            "scope": "2b99ddb1a6a5f217fe5cff37164a75a7",
+            "fingerprint": "options:theme:2b99ddb1a6a5f217fe5cff37164a75a7"
+        },
+        {
+            "owner_type": "user",
+            "owner_id": 42,
+            "scope": "1f5a22e5f93f7968e7ad2a1774786b40",
+            "fingerprint": "options:theme:1f5a22e5f93f7968e7ad2a1774786b40"
+        },
+        {
+            "owner_type": "team1",
+            "owner_id": 3,
+            "scope": "4d394102a915dee9dc90f75f5041b2f9",
+            "fingerprint": "options:theme:4d394102a915dee9dc90f75f5041b2f9"
+        },
+        {
+            "owner_type": "team",
+            "owner_id": 13,
+            "scope": "32145c9964007d150437ee47052e534c",
+            "fingerprint": "options:theme:32145c9964007d150437ee47052e534c"
+        },
+        {
+            "owner_type": "App\\Models\\User",
+            "owner_id": 7,
+            "scope": "f4565e6424aaf40c6f9ff59b321717e7",
+            "fingerprint": "options:theme:f4565e6424aaf40c6f9ff59b321717e7"
+        },
+        {
+            "owner_type": "team",
+            "owner_id": "abc",
+            "scope": "52755f63de0beae7896d64898b278bd0",
+            "fingerprint": "options:theme:52755f63de0beae7896d64898b278bd0"
+        },
+        {
+            "owner_type": "team",
+            "owner_id": "01J0000000000000000000000Z",
+            "scope": "124df3ae5f5d8eb9104508c8d00ac930",
+            "fingerprint": "options:theme:124df3ae5f5d8eb9104508c8d00ac930"
+        },
+        {
+            "owner_type": "žltý",
+            "owner_id": 5,
+            "scope": "4f381ca16ab1c8f4190daf5fe71c3fef",
+            "fingerprint": "options:theme:4f381ca16ab1c8f4190daf5fe71c3fef"
+        }
+    ]
+}
