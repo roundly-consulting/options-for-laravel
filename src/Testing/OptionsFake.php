@@ -36,6 +36,15 @@ final class OptionsFake extends OptionsManager
     private array $store = [];
 
     /**
+     * Each scope's keys in the order of their first write. A forgotten key keeps its
+     * place, so a later write revives it there, as a soft-deleted row keeps its id
+     * in the real manager's listings.
+     *
+     * @var array<string, list<string>>
+     */
+    private array $order = [];
+
+    /**
      * The owner type and id behind each non-global scope, for export().
      *
      * @var array<string, array{0: string, 1: int|string}>
@@ -132,7 +141,7 @@ final class OptionsFake extends OptionsManager
      */
     public function all(?Model $owner = null): Collection
     {
-        return $this->onlyReadable(collect($this->store[$this->scope($owner)] ?? []), $owner);
+        return $this->onlyReadable(collect($this->ordered($this->scope($owner))), $owner);
     }
 
     /**
@@ -145,14 +154,14 @@ final class OptionsFake extends OptionsManager
     {
         $payloads = [];
 
-        foreach ($this->store as $scope => $values) {
+        foreach (array_keys($this->store) as $scope) {
             if ($owner !== null ? $scope !== $this->scope($owner) : ($globalOnly && $scope !== 'global')) {
                 continue;
             }
 
             [$ownerType, $ownerId] = $this->owners[$scope] ?? [null, null];
 
-            foreach ($values as $key => $value) {
+            foreach ($this->ordered($scope) as $key => $value) {
                 $payloads[] = new OptionPayload($key, $value, $ownerType, $ownerId);
             }
         }
@@ -262,6 +271,28 @@ final class OptionsFake extends OptionsManager
         }
 
         $this->store[$scope][$key] = $value;
+
+        if (! in_array($key, $this->order[$scope] ?? [], true)) {
+            $this->order[$scope][] = $key;
+        }
+    }
+
+    /**
+     * A scope's stored values in first-write order.
+     *
+     * @return array<string, mixed>
+     */
+    private function ordered(string $scope): array
+    {
+        $values = [];
+
+        foreach ($this->order[$scope] ?? [] as $key) {
+            if (array_key_exists($key, $this->store[$scope] ?? [])) {
+                $values[$key] = $this->store[$scope][$key];
+            }
+        }
+
+        return $values;
     }
 
     private function guardRead(mixed $instance, ?Model $owner): void

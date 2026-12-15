@@ -370,3 +370,20 @@ it('returns the stored value to both racing first remember() calls, like the rea
 
     expect(fn () => $fake->assertSet(ThemeOption::class, 'from-a'))->toThrow(AssertionFailedError::class);
 });
+
+it('exports a forgotten option in its place, as the real manager orders by row id', function (): void {
+    $sequence = function (): array {
+        Options::set(ThemeOption::class, 'dark');
+        Options::set(LocaleOption::class, 'sk');
+        Options::forget(ThemeOption::class);
+        Options::set(ThemeOption::class, 'light');
+
+        return array_map(fn (OptionPayload $payload): string => $payload->key, Options::export(globalOnly: true));
+    };
+
+    $real = $sequence();
+    Options::fake();
+
+    expect($real)->toBe(['theme', 'locale'])
+        ->and($sequence())->toBe($real);
+});

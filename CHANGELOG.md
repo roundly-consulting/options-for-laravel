@@ -6,6 +6,11 @@ All notable changes to `options-for-laravel` are documented in this file. The fo
 
 ## Unreleased
 
+### Fixed
+
+- `OptionsFake::export()` keeps a forgotten option in its place when it is set again, as the real manager
+  exports by row id (a forgotten row is revived, keeping its id).
+
 ## 2.0.0 - 2026-11-07
 
 ### Changed
