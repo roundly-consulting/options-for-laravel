@@ -6,6 +6,8 @@ All notable changes to `options-for-laravel` are documented in this file. The fo
 
 ## Unreleased
 
+## 2.0.1 - 2026-12-16
+
 ### Fixed
 
 - `OptionsFake::export()` keeps a forgotten option in its place when it is set again, as the real manager
